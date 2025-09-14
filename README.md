@@ -1,4 +1,4 @@
 # Singh-Codes
 This is my first Git Repository.
 <br>
-Author - Prashant Singh (Codes)
+Author - Prashant Singh (Code)
